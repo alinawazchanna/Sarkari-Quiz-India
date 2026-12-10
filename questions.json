@@ -1,0 +1,882 @@
+[
+ {
+  "correct": 2,
+  "exam": "both",
+  "explanation_en": "Article 21 states that no person shall be deprived of his life or personal liberty except according to procedure established by law.",
+  "explanation_hi": "अनुच्छेद 21 कहता है कि किसी भी व्यक्ति को विधि द्वारा स्थापित प्रक्रिया के अलावा उसके जीवन या व्यक्तिगत स्वतंत्रता से वंचित नहीं किया जाएगा।",
+  "id": "gk01",
+  "options_en": [
+   "Article 14",
+   "Article 19",
+   "Article 21",
+   "Article 32"
+  ],
+  "options_hi": [
+   "अनुच्छेद 14",
+   "अनुच्छेद 19",
+   "अनुच्छेद 21",
+   "अनुच्छेद 32"
+  ],
+  "question_en": "Which Article of the Indian Constitution guarantees the Right to Life and Personal Liberty?",
+  "question_hi": "भारतीय संविधान का कौन सा अनुच्छेद जीवन और व्यक्तिगत स्वतंत्रता के अधिकार की गारंटी देता है?",
+  "subject": "GK"
+ },
+ {
+  "correct": 1,
+  "exam": "both",
+  "explanation_en": "Dr. Rajendra Prasad became the first President of India on 26 January 1950.",
+  "explanation_hi": "डॉ. राजेंद्र प्रसाद 26 जनवरी 1950 को भारत के पहले राष्ट्रपति बने।",
+  "id": "gk02",
+  "options_en": [
+   "Dr. S. Radhakrishnan",
+   "Dr. Rajendra Prasad",
+   "Gyani Zail Singh",
+   "Dr. A. P. J. Abdul Kalam"
+  ],
+  "options_hi": [
+   "डॉ. एस. राधाकृष्णन",
+   "डॉ. राजेंद्र प्रसाद",
+   "ज्ञानी जैल सिंह",
+   "डॉ. ए. पी. जे. अब्दुल कलाम"
+  ],
+  "question_en": "Who was the first President of India?",
+  "question_hi": "भारत के पहले राष्ट्रपति कौन थे?",
+  "subject": "GK"
+ },
+ {
+  "correct": 3,
+  "exam": "both",
+  "explanation_en": "The Ganga is the longest river in India, flowing about 2,525 km from Gangotri to the Bay of Bengal.",
+  "explanation_hi": "गंगा भारत की सबसे लंबी नदी है, जो गंगोत्री से बंगाल की खाड़ी तक लगभग 2,525 किमी बहती है।",
+  "id": "gk03",
+  "options_en": [
+   "Yamuna",
+   "Brahmaputra",
+   "Godavari",
+   "Ganga"
+  ],
+  "options_hi": [
+   "यमुना",
+   "ब्रह्मपुत्र",
+   "गोदावरी",
+   "गंगा"
+  ],
+  "question_en": "Which is the longest river in India?",
+  "question_hi": "भारत की सबसे लंबी नदी कौन सी है?",
+  "subject": "GK"
+ },
+ {
+  "correct": 1,
+  "exam": "SSC",
+  "explanation_en": "Canberra is the capital of Australia; Sydney is its largest city but not the capital.",
+  "explanation_hi": "कैनबरा ऑस्ट्रेलिया की राजधानी है; सिडनी उसका सबसे बड़ा शहर है, लेकिन राजधानी नहीं है।",
+  "id": "gk04",
+  "options_en": [
+   "Sydney",
+   "Canberra",
+   "Melbourne",
+   "Perth"
+  ],
+  "options_hi": [
+   "सिडनी",
+   "कैनबरा",
+   "मेलबर्न",
+   "पर्थ"
+  ],
+  "question_en": "What is the capital of Australia?",
+  "question_hi": "ऑस्ट्रेलिया की राजधानी क्या है?",
+  "subject": "GK"
+ },
+ {
+  "correct": 2,
+  "exam": "both",
+  "explanation_en": "The Tropic of Cancer passes through 8 Indian states, including Madhya Pradesh, Gujarat, Rajasthan and West Bengal.",
+  "explanation_hi": "कर्क रेखा भारत के 8 राज्यों से होकर गुजरती है, जिनमें मध्य प्रदेश, गुजरात, राजस्थान और पश्चिम बंगाल शामिल हैं।",
+  "id": "gk05",
+  "options_en": [
+   "Punjab",
+   "Kerala",
+   "Madhya Pradesh",
+   "Haryana"
+  ],
+  "options_hi": [
+   "पंजाब",
+   "केरल",
+   "मध्य प्रदेश",
+   "हरियाणा"
+  ],
+  "question_en": "Through which of the following states does the Tropic of Cancer pass?",
+  "question_hi": "कर्क रेखा निम्नलिखित में से किस राज्य से होकर गुजरती है?",
+  "subject": "GK"
+ },
+ {
+  "correct": 0,
+  "exam": "SSC",
+  "explanation_en": "The Battle of Plassey was fought in 1757 between the British East India Company and the Nawab of Bengal, Siraj-ud-Daulah.",
+  "explanation_hi": "प्लासी का युद्ध 1757 में ब्रिटिश ईस्ट इंडिया कंपनी और बंगाल के नवाब सिराजुद्दौला के बीच लड़ा गया था।",
+  "id": "gk06",
+  "options_en": [
+   "1757",
+   "1764",
+   "1772",
+   "1782"
+  ],
+  "options_hi": [
+   "1757",
+   "1764",
+   "1772",
+   "1782"
+  ],
+  "question_en": "In which year was the Battle of Plassey fought?",
+  "question_hi": "प्लासी का युद्ध किस वर्ष लड़ा गया था?",
+  "subject": "GK"
+ },
+ {
+  "correct": 2,
+  "exam": "both",
+  "explanation_en": "The Bengal Tiger (Panthera tigris) is the national animal of India.",
+  "explanation_hi": "बंगाल टाइगर (पैंथेरा टाइग्रिस) भारत का राष्ट्रीय पशु है।",
+  "id": "gk07",
+  "options_en": [
+   "Asiatic Lion",
+   "Indian Elephant",
+   "Bengal Tiger",
+   "One-horned Rhinoceros"
+  ],
+  "options_hi": [
+   "एशियाई शेर",
+   "भारतीय हाथी",
+   "बंगाल टाइगर",
+   "एक सींग वाला गैंडा"
+  ],
+  "question_en": "Which animal is the national animal of India?",
+  "question_hi": "भारत का राष्ट्रीय पशु कौन सा है?",
+  "subject": "GK"
+ },
+ {
+  "correct": 2,
+  "exam": "Railway",
+  "explanation_en": "Weightlifter Karnam Malleswari won a bronze medal at the Sydney Olympics in 2000, becoming the first Indian woman to win an Olympic medal.",
+  "explanation_hi": "भारोत्तोलक कर्णम मल्लेश्वरी ने 2000 में सिडनी ओलंपिक में कांस्य पदक जीता और ओलंपिक पदक जीतने वाली पहली भारतीय महिला बनीं।",
+  "id": "gk08",
+  "options_en": [
+   "P. T. Usha",
+   "Mary Kom",
+   "Karnam Malleswari",
+   "Sakshi Malik"
+  ],
+  "options_hi": [
+   "पी. टी. उषा",
+   "मैरी कॉम",
+   "कर्णम मल्लेश्वरी",
+   "साक्षी मलिक"
+  ],
+  "question_en": "Who was the first Indian woman to win an Olympic medal?",
+  "question_hi": "ओलंपिक पदक जीतने वाली पहली भारतीय महिला कौन थीं?",
+  "subject": "GK"
+ },
+ {
+  "correct": 2,
+  "exam": "both",
+  "explanation_en": "The Yen is the official currency of Japan. Won is used in South Korea and Yuan in China.",
+  "explanation_hi": "येन जापान की आधिकारिक मुद्रा है। वॉन दक्षिण कोरिया में और युआन चीन में उपयोग होता है।",
+  "id": "gk09",
+  "options_en": [
+   "Won",
+   "Yuan",
+   "Yen",
+   "Ringgit"
+  ],
+  "options_hi": [
+   "वॉन",
+   "युआन",
+   "येन",
+   "रिंगगिट"
+  ],
+  "question_en": "What is the currency of Japan?",
+  "question_hi": "जापान की मुद्रा क्या है?",
+  "subject": "GK"
+ },
+ {
+  "correct": 1,
+  "exam": "SSC",
+  "explanation_en": "The Dadasaheb Phalke Award is India's highest award in cinema, presented annually at the National Film Awards ceremony.",
+  "explanation_hi": "दादासाहेब फाल्के पुरस्कार सिनेमा में भारत का सर्वोच्च पुरस्कार है, जो हर वर्ष राष्ट्रीय फिल्म पुरस्कार समारोह में दिया जाता है।",
+  "id": "gk10",
+  "options_en": [
+   "Literature",
+   "Cinema",
+   "Sports",
+   "Science"
+  ],
+  "options_hi": [
+   "साहित्य",
+   "सिनेमा",
+   "खेल",
+   "विज्ञान"
+  ],
+  "question_en": "The Dadasaheb Phalke Award is given for outstanding contribution to which field?",
+  "question_hi": "दादासाहेब फाल्के पुरस्कार किस क्षेत्र में उत्कृष्ट योगदान के लिए दिया जाता है?",
+  "subject": "GK"
+ },
+ {
+  "correct": 1,
+  "exam": "both",
+  "explanation_en": "25% of 240 = (25/100) × 240 = 60.",
+  "explanation_hi": "240 का 25% = (25/100) × 240 = 60।",
+  "id": "ma01",
+  "options_en": [
+   "50",
+   "60",
+   "75",
+   "80"
+  ],
+  "options_hi": [
+   "50",
+   "60",
+   "75",
+   "80"
+  ],
+  "question_en": "What is 25% of 240?",
+  "question_hi": "240 का 25% कितना है?",
+  "subject": "Maths"
+ },
+ {
+  "correct": 2,
+  "exam": "both",
+  "explanation_en": "Sum = 150. Average = 150 ÷ 5 = 30.",
+  "explanation_hi": "योग = 150। औसत = 150 ÷ 5 = 30।",
+  "id": "ma02",
+  "options_en": [
+   "25",
+   "28",
+   "30",
+   "35"
+  ],
+  "options_hi": [
+   "25",
+   "28",
+   "30",
+   "35"
+  ],
+  "question_en": "What is the average of 10, 20, 30, 40 and 50?",
+  "question_hi": "10, 20, 30, 40 और 50 का औसत क्या है?",
+  "subject": "Maths"
+ },
+ {
+  "correct": 2,
+  "exam": "SSC",
+  "explanation_en": "SI = (P × R × T) / 100 = (1000 × 10 × 2) / 100 = ₹200.",
+  "explanation_hi": "साधारण ब्याज = (मूलधन × दर × समय) / 100 = (1000 × 10 × 2) / 100 = ₹200।",
+  "id": "ma03",
+  "options_en": [
+   "₹100",
+   "₹150",
+   "₹200",
+   "₹210"
+  ],
+  "options_hi": [
+   "₹100",
+   "₹150",
+   "₹200",
+   "₹210"
+  ],
+  "question_en": "What is the simple interest on ₹1,000 at 10% per annum for 2 years?",
+  "question_hi": "₹1,000 पर 10% वार्षिक दर से 2 वर्ष का साधारण ब्याज कितना होगा?",
+  "subject": "Maths"
+ },
+ {
+  "correct": 2,
+  "exam": "Railway",
+  "explanation_en": "Total work = 15 × 12 = 180 worker-days. Days for 10 workers = 180 ÷ 10 = 18 days.",
+  "explanation_hi": "कुल काम = 15 × 12 = 180 मज़दूर-दिन। 10 मज़दूरों के लिए दिन = 180 ÷ 10 = 18 दिन।",
+  "id": "ma04",
+  "options_en": [
+   "8 days",
+   "15 days",
+   "18 days",
+   "20 days"
+  ],
+  "options_hi": [
+   "8 दिन",
+   "15 दिन",
+   "18 दिन",
+   "20 दिन"
+  ],
+  "question_en": "15 workers can finish a work in 12 days. In how many days can 10 workers finish the same work?",
+  "question_hi": "15 मज़दूर किसी काम को 12 दिनों में पूरा करते हैं। 10 मज़दूर उसी काम को कितने दिनों में पूरा करेंगे?",
+  "subject": "Maths"
+ },
+ {
+  "correct": 2,
+  "exam": "both",
+  "explanation_en": "Area of a square = side × side = 9 × 9 = 81 cm².",
+  "explanation_hi": "वर्ग का क्षेत्रफल = भुजा × भुजा = 9 × 9 = 81 वर्ग सेमी।",
+  "id": "ma05",
+  "options_en": [
+   "36 cm²",
+   "72 cm²",
+   "81 cm²",
+   "90 cm²"
+  ],
+  "options_hi": [
+   "36 वर्ग सेमी",
+   "72 वर्ग सेमी",
+   "81 वर्ग सेमी",
+   "90 वर्ग सेमी"
+  ],
+  "question_en": "What is the area of a square whose side is 9 cm?",
+  "question_hi": "एक वर्ग का क्षेत्रफल क्या है जिसकी भुजा 9 सेमी है?",
+  "subject": "Maths"
+ },
+ {
+  "correct": 2,
+  "exam": "Railway",
+  "explanation_en": "To convert km/h to m/s, multiply by 5/18: 60 × 5/18 = 16.67 m/s.",
+  "explanation_hi": "किमी/घंटा को मी/से में बदलने के लिए 5/18 से गुणा करें: 60 × 5/18 = 16.67 मी/से।",
+  "id": "ma06",
+  "options_en": [
+   "12.5 m/s",
+   "15 m/s",
+   "16.67 m/s",
+   "20 m/s"
+  ],
+  "options_hi": [
+   "12.5 मी/से",
+   "15 मी/से",
+   "16.67 मी/से",
+   "20 मी/से"
+  ],
+  "question_en": "A train runs at 60 km/h. What is its speed in metres per second?",
+  "question_hi": "एक ट्रेन 60 किमी/घंटा की गति से चलती है। उसकी गति मीटर प्रति सेकंड में क्या है?",
+  "subject": "Maths"
+ },
+ {
+  "correct": 2,
+  "exam": "SSC",
+  "explanation_en": "Profit = 920 − 800 = ₹120. Profit % = (120/800) × 100 = 15%.",
+  "explanation_hi": "लाभ = 920 − 800 = ₹120। लाभ % = (120/800) × 100 = 15%।",
+  "id": "ma07",
+  "options_en": [
+   "10%",
+   "12%",
+   "15%",
+   "20%"
+  ],
+  "options_hi": [
+   "10%",
+   "12%",
+   "15%",
+   "20%"
+  ],
+  "question_en": "An article bought for ₹800 is sold for ₹920. What is the profit percentage?",
+  "question_hi": "₹800 में खरीदी गई एक वस्तु ₹920 में बेची जाती है। लाभ प्रतिशत कितना है?",
+  "subject": "Maths"
+ },
+ {
+  "correct": 1,
+  "exam": "both",
+  "explanation_en": "Multiples of 12: 12, 24, 36… Multiples of 18: 18, 36… The smallest common multiple is 36.",
+  "explanation_hi": "12 के गुणज: 12, 24, 36… 18 के गुणज: 18, 36… सबसे छोटा उभयनिष्ठ गुणज 36 है।",
+  "id": "ma08",
+  "options_en": [
+   "24",
+   "36",
+   "54",
+   "72"
+  ],
+  "options_hi": [
+   "24",
+   "36",
+   "54",
+   "72"
+  ],
+  "question_en": "What is the LCM of 12 and 18?",
+  "question_hi": "12 और 18 का लघुत्तम समापवर्त्य (LCM) क्या है?",
+  "subject": "Maths"
+ },
+ {
+  "correct": 2,
+  "exam": "both",
+  "explanation_en": "Let the numbers be 2x and 3x. 5x = 50, so x = 10. Larger number = 3 × 10 = 30.",
+  "explanation_hi": "माना संख्याएँ 2x और 3x हैं। 5x = 50, इसलिए x = 10। बड़ी संख्या = 3 × 10 = 30।",
+  "id": "ma09",
+  "options_en": [
+   "20",
+   "25",
+   "30",
+   "35"
+  ],
+  "options_hi": [
+   "20",
+   "25",
+   "30",
+   "35"
+  ],
+  "question_en": "Two numbers are in the ratio 2 : 3 and their sum is 50. What is the larger number?",
+  "question_hi": "दो संख्याएँ 2 : 3 के अनुपात में हैं और उनका योग 50 है। बड़ी संख्या कौन सी है?",
+  "subject": "Maths"
+ },
+ {
+  "correct": 1,
+  "exam": "both",
+  "explanation_en": "Discount = 20% of 500 = ₹100. Price after discount = 500 − 100 = ₹400.",
+  "explanation_hi": "छूट = 500 का 20% = ₹100। छूट के बाद मूल्य = 500 − 100 = ₹400।",
+  "id": "ma10",
+  "options_en": [
+   "₹380",
+   "₹400",
+   "₹420",
+   "₹450"
+  ],
+  "options_hi": [
+   "₹380",
+   "₹400",
+   "₹420",
+   "₹450"
+  ],
+  "question_en": "After a discount of 20%, an item priced at ₹500 costs how much?",
+  "question_hi": "20% की छूट के बाद, ₹500 मूल्य की वस्तु कितने में मिलेगी?",
+  "subject": "Maths"
+ },
+ {
+  "correct": 2,
+  "exam": "both",
+  "explanation_en": "Differences are 4, 6, 8, 10 — increasing by 2. Next difference is 12, so 30 + 12 = 42.",
+  "explanation_hi": "अंतर 4, 6, 8, 10 हैं — हर बार 2 बढ़ रहा है। अगला अंतर 12 होगा, इसलिए 30 + 12 = 42।",
+  "id": "re01",
+  "options_en": [
+   "36",
+   "40",
+   "42",
+   "44"
+  ],
+  "options_hi": [
+   "36",
+   "40",
+   "42",
+   "44"
+  ],
+  "question_en": "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+  "question_hi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 2, 6, 12, 20, 30, ?",
+  "subject": "Reasoning"
+ },
+ {
+  "correct": 3,
+  "exam": "both",
+  "explanation_en": "Apple, Mango and Banana are fruits; Potato is a vegetable.",
+  "explanation_hi": "सेब, आम और केला फल हैं; आलू एक सब्ज़ी है।",
+  "id": "re02",
+  "options_en": [
+   "Apple",
+   "Mango",
+   "Banana",
+   "Potato"
+  ],
+  "options_hi": [
+   "सेब",
+   "आम",
+   "केला",
+   "आलू"
+  ],
+  "question_en": "Find the odd one out: Apple, Mango, Banana, Potato",
+  "question_hi": "असंगत चुनिए: सेब, आम, केला, आलू",
+  "subject": "Reasoning"
+ },
+ {
+  "correct": 1,
+  "exam": "SSC",
+  "explanation_en": "C=3, A=1, T=20. Sum = 3 + 1 + 20 = 24.",
+  "explanation_hi": "C=3, A=1, T=20। योग = 3 + 1 + 20 = 24।",
+  "id": "re03",
+  "options_en": [
+   "22",
+   "24",
+   "26",
+   "28"
+  ],
+  "options_hi": [
+   "22",
+   "24",
+   "26",
+   "28"
+  ],
+  "question_en": "If DOG is coded as 26 (sum of letter positions: D=4, O=15, G=7), how is CAT coded?",
+  "question_hi": "यदि DOG को 26 लिखा जाता है (अक्षरों के स्थानों का योग: D=4, O=15, G=7), तो CAT को कैसे लिखा जाएगा?",
+  "subject": "Reasoning"
+ },
+ {
+  "correct": 2,
+  "exam": "Railway",
+  "explanation_en": "Facing north, a right turn points east. So Ram is facing East.",
+  "explanation_hi": "उत्तर की ओर मुँह करके दाईं ओर मुड़ने पर दिशा पूर्व हो जाती है। इसलिए राम का मुँह पूर्व की ओर है।",
+  "id": "re04",
+  "options_en": [
+   "North",
+   "South",
+   "East",
+   "West"
+  ],
+  "options_hi": [
+   "उत्तर",
+   "दक्षिण",
+   "पूर्व",
+   "पश्चिम"
+  ],
+  "question_en": "Ram walks 5 km north, then turns right and walks 3 km. In which direction is he facing now?",
+  "question_hi": "राम 5 किमी उत्तर की ओर चलता है, फिर दाईं ओर मुड़कर 3 किमी चलता है। अब उसका मुँह किस दिशा में है?",
+  "subject": "Reasoning"
+ },
+ {
+  "correct": 2,
+  "exam": "both",
+  "explanation_en": "Gaps grow by one each time: +2, +3, +4, +5. Next gap is +6, so O + 6 = U.",
+  "explanation_hi": "अंतर हर बार एक बढ़ता है: +2, +3, +4, +5। अगला अंतर +6 होगा, इसलिए O + 6 = U।",
+  "id": "re05",
+  "options_en": [
+   "S",
+   "T",
+   "U",
+   "V"
+  ],
+  "options_hi": [
+   "S",
+   "T",
+   "U",
+   "V"
+  ],
+  "question_en": "Find the next letter in the series: A, C, F, J, O, ?",
+  "question_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: A, C, F, J, O, ?",
+  "subject": "Reasoning"
+ },
+ {
+  "correct": 1,
+  "exam": "both",
+  "explanation_en": "B and C are siblings, and A is B's mother, so A is also C's mother.",
+  "explanation_hi": "B और C भाई-बहन हैं, और A, B की माँ है, इसलिए A, C की भी माँ है।",
+  "id": "re06",
+  "options_en": [
+   "Aunt",
+   "Mother",
+   "Grandmother",
+   "Sister"
+  ],
+  "options_hi": [
+   "चाची/बुआ",
+   "माँ",
+   "दादी/नानी",
+   "बहन"
+  ],
+  "question_en": "A is the mother of B. B is the sister of C. How is A related to C?",
+  "question_hi": "A, B की माँ है। B, C की बहन है। A का C से क्या संबंध है?",
+  "subject": "Reasoning"
+ },
+ {
+  "correct": 2,
+  "exam": "both",
+  "explanation_en": "Each term is double the previous one: 40 × 2 = 80.",
+  "explanation_hi": "प्रत्येक पद पिछले पद का दोगुना है: 40 × 2 = 80।",
+  "id": "re07",
+  "options_en": [
+   "60",
+   "70",
+   "80",
+   "100"
+  ],
+  "options_hi": [
+   "60",
+   "70",
+   "80",
+   "100"
+  ],
+  "question_en": "Find the next number in the series: 5, 10, 20, 40, ?",
+  "question_hi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 5, 10, 20, 40, ?",
+  "subject": "Reasoning"
+ },
+ {
+  "correct": 0,
+  "exam": "both",
+  "explanation_en": "A bird moves by flying; a fish moves by swimming.",
+  "explanation_hi": "पक्षी उड़कर चलता है; मछली तैरकर चलती है।",
+  "id": "re08",
+  "options_en": [
+   "Swim",
+   "Walk",
+   "Crawl",
+   "Jump"
+  ],
+  "options_hi": [
+   "तैरना",
+   "चलना",
+   "रेंगना",
+   "कूदना"
+  ],
+  "question_en": "Bird : Fly :: Fish : ?",
+  "question_hi": "पक्षी : उड़ना :: मछली : ?",
+  "subject": "Reasoning"
+ },
+ {
+  "correct": 3,
+  "exam": "SSC",
+  "explanation_en": "121 = 11², 144 = 12² and 169 = 13² are perfect squares. 180 is not a perfect square.",
+  "explanation_hi": "121 = 11², 144 = 12² और 169 = 13² पूर्ण वर्ग हैं। 180 पूर्ण वर्ग नहीं है।",
+  "id": "re09",
+  "options_en": [
+   "121",
+   "144",
+   "169",
+   "180"
+  ],
+  "options_hi": [
+   "121",
+   "144",
+   "169",
+   "180"
+  ],
+  "question_en": "Find the odd one out: 121, 144, 169, 180",
+  "question_hi": "असंगत चुनिए: 121, 144, 169, 180",
+  "subject": "Reasoning"
+ },
+ {
+  "correct": 1,
+  "exam": "Railway",
+  "explanation_en": "10 days = 1 full week + 3 days. Monday + 3 days = Thursday.",
+  "explanation_hi": "10 दिन = 1 पूरा सप्ताह + 3 दिन। सोमवार + 3 दिन = गुरुवार।",
+  "id": "re10",
+  "options_en": [
+   "Wednesday",
+   "Thursday",
+   "Friday",
+   "Saturday"
+  ],
+  "options_hi": [
+   "बुधवार",
+   "गुरुवार",
+   "शुक्रवार",
+   "शनिवार"
+  ],
+  "question_en": "If today is Monday, what day will it be after 10 days?",
+  "question_hi": "यदि आज सोमवार है, तो 10 दिन बाद कौन सा दिन होगा?",
+  "subject": "Reasoning"
+ },
+ {
+  "correct": 1,
+  "exam": "both",
+  "explanation_en": "'Joyful' means full of joy, which is closest in meaning to 'happy'.",
+  "explanation_hi": "'Joyful' का अर्थ है खुशी से भरा, जो 'happy' के अर्थ के सबसे निकट है।",
+  "id": "en01",
+  "options_en": [
+   "Sad",
+   "Joyful",
+   "Angry",
+   "Tired"
+  ],
+  "options_hi": [
+   "Sad",
+   "Joyful",
+   "Angry",
+   "Tired"
+  ],
+  "question_en": "Choose the word closest in meaning to HAPPY.",
+  "question_hi": "HAPPY के अर्थ के सबसे निकट शब्द चुनिए।",
+  "subject": "English"
+ },
+ {
+  "correct": 1,
+  "exam": "both",
+  "explanation_en": "'Ancient' means very old; its opposite is 'modern', meaning belonging to the present time.",
+  "explanation_hi": "'Ancient' का अर्थ है बहुत पुराना; इसका विपरीत 'modern' है, जिसका अर्थ है वर्तमान समय का।",
+  "id": "en02",
+  "options_en": [
+   "Old",
+   "Modern",
+   "Antique",
+   "Early"
+  ],
+  "options_hi": [
+   "Old",
+   "Modern",
+   "Antique",
+   "Early"
+  ],
+  "question_en": "Choose the word opposite in meaning to ANCIENT.",
+  "question_hi": "ANCIENT के विपरीत अर्थ वाला शब्द चुनिए।",
+  "subject": "English"
+ },
+ {
+  "correct": 1,
+  "exam": "both",
+  "explanation_en": "With 'she' (third person singular), the verb takes -s: 'She goes to school daily.'",
+  "explanation_hi": "'She' (तृतीय पुरुष एकवचन) के साथ क्रिया में -s लगता है: 'She goes to school daily.'",
+  "id": "en03",
+  "options_en": [
+   "She go to school daily.",
+   "She goes to school daily.",
+   "She going to school daily.",
+   "She gone to school daily."
+  ],
+  "options_hi": [
+   "She go to school daily.",
+   "She goes to school daily.",
+   "She going to school daily.",
+   "She gone to school daily."
+  ],
+  "question_en": "Choose the grammatically correct sentence.",
+  "question_hi": "व्याकरण की दृष्टि से सही वाक्य चुनिए।",
+  "subject": "English"
+ },
+ {
+  "correct": 1,
+  "exam": "both",
+  "explanation_en": "Teach is an irregular verb: teach – taught – taught.",
+  "explanation_hi": "Teach एक अनियमित क्रिया है: teach – taught – taught।",
+  "id": "en04",
+  "options_en": [
+   "Teached",
+   "Taught",
+   "Teaching",
+   "Teachen"
+  ],
+  "options_hi": [
+   "Teached",
+   "Taught",
+   "Teaching",
+   "Teachen"
+  ],
+  "question_en": "What is the past tense of TEACH?",
+  "question_hi": "TEACH का भूतकाल (past tense) क्या है?",
+  "subject": "English"
+ },
+ {
+  "correct": 2,
+  "exam": "both",
+  "explanation_en": "'Child' has the irregular plural 'children'.",
+  "explanation_hi": "'Child' का अनियमित बहुवचन 'children' है।",
+  "id": "en05",
+  "options_en": [
+   "Childs",
+   "Childes",
+   "Children",
+   "Childrens"
+  ],
+  "options_hi": [
+   "Childs",
+   "Childes",
+   "Children",
+   "Childrens"
+  ],
+  "question_en": "What is the plural of CHILD?",
+  "question_hi": "CHILD का बहुवचन क्या है?",
+  "subject": "English"
+ },
+ {
+  "correct": 1,
+  "exam": "SSC",
+  "explanation_en": "'Since' is used with a point of time (2020); 'for' is used with a duration (e.g. for five years).",
+  "explanation_hi": "'Since' का प्रयोग समय के बिंदु (2020) के साथ होता है; 'for' का प्रयोग अवधि के साथ होता है (जैसे for five years)।",
+  "id": "en06",
+  "options_en": [
+   "for",
+   "since",
+   "from",
+   "by"
+  ],
+  "options_hi": [
+   "for",
+   "since",
+   "from",
+   "by"
+  ],
+  "question_en": "Fill in the blank: He has been working here ___ 2020.",
+  "question_hi": "रिक्त स्थान भरिए: He has been working here ___ 2020.",
+  "subject": "English"
+ },
+ {
+  "correct": 1,
+  "exam": "both",
+  "explanation_en": "'Rapid' means happening very quickly, so 'fast' is closest in meaning.",
+  "explanation_hi": "'Rapid' का अर्थ है बहुत तेज़ी से होने वाला, इसलिए 'fast' इसके अर्थ के सबसे निकट है।",
+  "id": "en07",
+  "options_en": [
+   "Slow",
+   "Fast",
+   "Weak",
+   "Late"
+  ],
+  "options_hi": [
+   "Slow",
+   "Fast",
+   "Weak",
+   "Late"
+  ],
+  "question_en": "Choose the word closest in meaning to RAPID.",
+  "question_hi": "RAPID के अर्थ के सबसे निकट शब्द चुनिए।",
+  "subject": "English"
+ },
+ {
+  "correct": 1,
+  "exam": "both",
+  "explanation_en": "'To break the ice' means to make people feel comfortable and start talking in a social situation.",
+  "explanation_hi": "'To break the ice' का अर्थ है सामाजिक स्थिति में लोगों को सहज करके बातचीत शुरू करना।",
+  "id": "en08",
+  "options_en": [
+   "To break something cold",
+   "To start a conversation in a social setting",
+   "To end a friendship",
+   "To feel very cold"
+  ],
+  "options_hi": [
+   "कुछ ठंडा तोड़ना",
+   "सामाजिक स्थिति में बातचीत शुरू करना",
+   "दोस्ती समाप्त करना",
+   "बहुत ठंड लगना"
+  ],
+  "question_en": "What does the idiom 'to break the ice' mean?",
+  "question_hi": "'To break the ice' मुहावरे का क्या अर्थ है?",
+  "subject": "English"
+ },
+ {
+  "correct": 1,
+  "exam": "Railway",
+  "explanation_en": "The correct spelling is O-C-C-A-S-I-O-N: 'occasion'.",
+  "explanation_hi": "सही वर्तनी है O-C-C-A-S-I-O-N: 'occasion'।",
+  "id": "en09",
+  "options_en": [
+   "Occassion",
+   "Occasion",
+   "Ocassion",
+   "Occation"
+  ],
+  "options_hi": [
+   "Occassion",
+   "Occasion",
+   "Ocassion",
+   "Occation"
+  ],
+  "question_en": "Choose the correctly spelt word.",
+  "question_hi": "सही वर्तनी वाला शब्द चुनिए।",
+  "subject": "English"
+ },
+ {
+  "correct": 1,
+  "exam": "both",
+  "explanation_en": "A 'polyglot' is a person who knows or uses several languages.",
+  "explanation_hi": "'Polyglot' वह व्यक्ति होता है जो कई भाषाएँ जानता या उपयोग करता है।",
+  "id": "en10",
+  "options_en": [
+   "Monolingual",
+   "Polyglot",
+   "Bilingual",
+   "Foreigner"
+  ],
+  "options_hi": [
+   "Monolingual",
+   "Polyglot",
+   "Bilingual",
+   "Foreigner"
+  ],
+  "question_en": "One word: A person who speaks many languages is called a…",
+  "question_hi": "एक शब्द: जो व्यक्ति कई भाषाएँ बोलता है, उसे कहते हैं…",
+  "subject": "English"
+ }
+]
