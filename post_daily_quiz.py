@@ -86,7 +86,7 @@ def build_poll_payload(channel_id, q):
         "type": "quiz",
         "correct_option_id": int(q["correct"]),
         "explanation": truncate(q.get("explanation_en", ""), EXPLANATION_LIMIT),
-        "is_anonymous": False,
+        "is_anonymous": True,
     }
 
 
